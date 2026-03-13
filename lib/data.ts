@@ -38,7 +38,8 @@ export const LINK_SECTIONS: LinkSection[] = [
     title: "Vercel",
     items: [
       { label: "The Drip — Deployments",  url: "https://vercel.com/kfarkye/drip-wc26/deployments",                    tag: "drip-wc26 · last good: 1dca565",  icon: "▲", iconStyle: "neutral" },
-      { label: "Sportsync — Deployments", url: "https://vercel.com/kfarkye/sportsync-ai-live-analytics/deployments", tag: "sportsync-ai-live-analytics",       icon: "▲", iconStyle: "neutral" },
+      { label: "Sportsync — Live",        url: "https://sportsync-ai-live-analytics.vercel.app/",                   tag: "sportsync-ai-live-analytics",       icon: "▲", iconStyle: "neutral" },
+      { label: "All Deployments",            url: "https://vercel.com/ro-uter/~/deployments",                          tag: "vercel.com/ro-uter",                  icon: "▲", iconStyle: "neutral" },
     ],
   },
   {
