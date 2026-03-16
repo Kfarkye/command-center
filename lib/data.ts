@@ -32,13 +32,17 @@ export const LINK_SECTIONS: LinkSection[] = [
       { label: "Sports DB — Logs",          url: "https://supabase.com/dashboard/project/qffzvrnbzabcokqqrwbv/logs/edge-functions", tag: "edge function logs", icon: "📋", iconStyle: "green" },
       { label: "Main DB — API Keys",        url: "https://supabase.com/dashboard/project/hixjxztrblfjbwavyyph/settings/api", tag: "hixjxztrblfjbwavyyph",  icon: "🗄", iconStyle: "blue" },
       { label: "Main DB — SQL Editor",      url: "https://supabase.com/dashboard/project/hixjxztrblfjbwavyyph/editor",       tag: "hixjxztrblfjbwavyyph",  icon: "⌗", iconStyle: "blue" },
+      { label: "SportsSync API — Dashboard",url: "https://supabase.com/dashboard/project/hylnixnuabtnmjcdnujm",              tag: "hylnixnuabtnmjcdnujm",  icon: "🗄", iconStyle: "purple" },
+      { label: "SportsSync API — Functions",url: "https://supabase.com/dashboard/project/hylnixnuabtnmjcdnujm/functions",     tag: "sync + match-context",   icon: "⚡", iconStyle: "purple" },
     ],
   },
   {
     title: "Vercel",
     items: [
       { label: "The Drip — Deployments",  url: "https://vercel.com/kfarkye/drip-wc26/deployments",                    tag: "drip-wc26 · last good: 1dca565",  icon: "▲", iconStyle: "neutral" },
+      { label: "SportsSync API",            url: "https://sportsync-api.vercel.app",                                  tag: "sportsync-api · $149/mo",           icon: "▲", iconStyle: "neutral" },
       { label: "Sportsync — Live",        url: "https://sportsync-ai-live-analytics.vercel.app/",                   tag: "sportsync-ai-live-analytics",       icon: "▲", iconStyle: "neutral" },
+      { label: "Touchpoint Grid",           url: "https://touchpoint-grid.vercel.app/",                               tag: "healthcare recruiting · 78 candidates", icon: "▲", iconStyle: "purple" },
       { label: "All Deployments",            url: "https://vercel.com/ro-uter/~/deployments",                          tag: "vercel.com/ro-uter",                  icon: "▲", iconStyle: "neutral" },
     ],
   },
@@ -65,6 +69,7 @@ export const LINK_SECTIONS: LinkSection[] = [
 export const STATUS_ITEMS = [
   { label: "Sports DB",    sub: "qffzvrnb" },
   { label: "Main DB",      sub: "hixjxztr" },
+  { label: "SportsSync",   sub: "hylnixnu" },
   { label: "The Drip",     sub: "thedrip.to" },
   { label: "wagelevel.fyi",sub: "H-1B tool" },
 ];
@@ -77,6 +82,8 @@ export const KEY_GROUPS: KeyGroup[] = [
       { id: "sports-service", label: "Sports DB — Service Role", hint: "eyJ..." },
       { id: "main-anon",      label: "Main DB — Anon Key",       hint: "eyJ..." },
       { id: "main-service",   label: "Main DB — Service Role",   hint: "eyJ..." },
+      { id: "api-anon",       label: "SportsSync API — Anon Key",hint: "eyJ..." },
+      { id: "api-service",    label: "SportsSync API — Service",  hint: "eyJ..." },
     ],
   },
   {
